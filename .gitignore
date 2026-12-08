@@ -1,0 +1,35 @@
+# Build output
+/gcal
+/gcal.exe
+/dist/
+/bin/
+*.test
+*.out
+coverage.*
+*.prof
+
+# Google OAuth secrets: never commit these.
+# (gcal keeps them in ~/.config/gcal, but guard against copies landing here.)
+credentials.json
+token.json
+client_secret_*.json
+*.apps.googleusercontent.com.json
+
+# Local state
+cache.json
+crash.log
+.env
+.env.*
+
+# Go workspace
+go.work
+go.work.sum
+/vendor/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
